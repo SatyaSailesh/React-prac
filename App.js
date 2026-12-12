@@ -1,4 +1,6 @@
-    // <div id="parent">
+    import React from "react";
+    import ReactDOM from "react-dom/client"
+   // <div id="parent">
     //   <div id="child">
     //     <h1>Heading</h1>
     //     </div>
@@ -6,6 +8,8 @@
     // </div>
   
     // the same way of creating nested elements using react is as follows
+
+   
     const parent = React.createElement("div",{id:"parent"},
         React.createElement("div",{id:"child"},
         [React.createElement("h1",{},"I am h1 tag"),

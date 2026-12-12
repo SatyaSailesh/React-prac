@@ -1,0 +1,33 @@
+{
+  "name": "react_practice",
+  "version": "1.0.0",
+  "description": "This is React pracitse",
+  "keywords": [],
+  "homepage": "https://github.com/SatyaSailesh/React-prac#readme",
+  "bugs": {
+    "url": "https://github.com/SatyaSailesh/React-prac/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SatyaSailesh/React-prac.git"
+  },
+  "license": "ISC",
+  "author": "sailesh",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "browserslist":[
+    "last 2 chrome version",
+    "last 2 firefox version",
+    "last 2 safari version"
+  ]
+
+}
