@@ -24,14 +24,18 @@ const Header=()=>{
     padding: "20px",
     borderRadius: "10px"
   }
-  const RestaurantCard=()=>{
+  const RestaurantCard=(props)=>{
+    //console.log(props);
+     
     return(
       <div className="res-card" style={styleCard}>
         <img className="res-logo" 
           src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuKBlZd3QOhBs-VJgBRSZ0A7vJDaiIY3Zgi4nAVb2oJxBpFVuM34xod-3aFZJJZtYdcza6Q4MeSY6wFkV4QDEp5IyKGbbeMtqfyoiUms30&s=10"
         alt= "reslogo" />
-        <h3>Meghana Foods</h3>
-        <h4>Biryani, North Indian, Asian</h4>
+        <h3>{props.resName}</h3>
+        <h4>{props.cusine}</h4>
+        <h4 className="rating"> ⭐ 4.4 stars</h4>
+        <h5 className="duration">38 min</h5>
       </div>
     );
   };
@@ -41,7 +45,13 @@ const Body=()=>{
         <div className="search">Search</div>
         <div className="res-container">
           {/* //restaurant cards will be displayed here */}
-          <RestaurantCard/>
+          <RestaurantCard 
+           resName="Meghana Foods"
+           cusine="Biryani,Asian"
+           />
+          <RestaurantCard
+           resName="KFC" cusine="Burger,Fast Food"/>
+         
         </div>
     </div>
   )
